@@ -1,0 +1,7 @@
+Occupancy,Temperature,Lighting,Time,EnergySaving
+Empty,High,On,Day,Yes
+Empty,High,Off,Day,Yes
+Occupied,High,On,Day,No
+Empty,Low,On,Day,Yes
+Occupied,Low,Off,Night,No
+Empty,High,On,Night,Yes
